@@ -1,0 +1,169 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #fcfcfc;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    overflow: hidden;
+}
+
+/* Section 1: Intro Section (Clean, White, Text-Driven) */
+.intro-section {
+    padding: 120px 0;
+    text-align: center;
+    background: #fff;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.main-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.premium-catchphrase {
+    font-family: 'Lora', serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    font-weight: 600;
+    color: #4a6a7e; /* Calm, professional slate blue */
+    margin-bottom: 30px;
+}
+
+.premium-description {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.btn-discover {
+    display: inline-block;
+    padding: 15px 40px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-discover:hover {
+    background: #555;
+    transform: translateY(-2px);
+}
+
+/* Section 2: Premium HD Photo Grid */
+.gallery-section {
+    padding: 100px 0;
+    background: #fdfdfd;
+}
+
+.gallery-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    color: #222;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.premium-grid {
+    display: grid;
+    /* This creates 2 professional columns that look like curated stock content */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+/* The HD Card Layout (The 'iStock' presentation) */
+.hd-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.06); /* Ultra-subtle, expensive looking shadow */
+    transition: transform 0.4s ease;
+}
+
+.hd-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-wrapper {
+    overflow: hidden;
+    position: relative;
+    padding-top: 60%; /* Ratio that matches high-end horizontal photography (e.g., 5:3) */
+}
+
+.premium-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* THE CORE INSTRUCTION: Replicate HD clarity by ensuring sharpness and minimal noise */
+    filter: brightness(1) contrast(1) saturate(1.1) blur(0px);
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+/* Hover Effect: The image zooms slightly and is 'revealed' in full clarity */
+.hd-card:hover .premium-image {
+    transform: scale(1.08);
+    filter: brightness(1.05) contrast(1.1) saturate(1.2);
+}
+
+/* Elegant Text Overlay */
+.hd-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 60%, transparent 100%);
+    color: #fff;
+    text-align: left;
+}
+
+.hd-overlay h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.hd-overlay p {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    font-weight: 300;
+    font-style: italic;
+    color: #d1d9df; /* Faded light blue text */
+}
+
+/* Footer */
+footer {
+    padding: 60px;
+    background: #111;
+    color: #999;
+    text-align: center;
+    font-size: 0.95rem;
+}
